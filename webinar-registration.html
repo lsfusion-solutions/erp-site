@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <meta name="description" content="Регистрация на вебинар lsFusion ERP" />
+    <meta name="keywords" content="" />
+    <title>Регистрация на вебинар | lsFusion ERP</title>
+    <style>
+        #webinar-registration .columns{display:flex;gap:50px;align-items:flex-start}
+        #webinar-registration .webinar-info{flex:1 1 auto;min-width:0}
+        #webinar-registration .form-wrap{flex:0 0 450px;background:#fff;border:1px solid #F1F8FA;border-radius:8px;padding:40px 50px;box-sizing:border-box}
+        @media (max-width:991px){#webinar-registration .columns{display:block}#webinar-registration .form-wrap{max-width:550px;margin:30px auto 0}}
+        @media (max-width:479px){#webinar-registration .form-wrap{padding:30px 20px}}
+        #webinar-registration .webinar-info h2{font-size:24px;line-height:30px;font-weight:600;margin:0 0 15px 0;color:#2C2A28}
+        #webinar-registration .webinar-info .when{font-size:18px;line-height:24px;margin:0 0 20px 0;color:#0E84BC;font-weight:600}
+        #webinar-registration .webinar-info p{font-size:16px;line-height:24px;margin:0 0 15px 0}
+        #webinar-registration .webinar-info h3{font-size:18px;line-height:24px;font-weight:600;margin:20px 0 10px 0}
+        #webinar-registration .webinar-info ul{list-style:disc;margin:0 0 15px 20px}
+        #webinar-registration .webinar-info ul li{font-size:16px;line-height:24px;margin:0 0 8px 0}
+        #webinar-registration .form-wrap h3{font-size:22px;line-height:28px;font-weight:600;margin:0 0 20px 0}
+        #webinar-registration .success{display:none;text-align:center;font-size:18px;line-height:26px;color:#2C2A28}
+        #webinar-registration .success strong{color:#0E84BC}
+        #webinar-registration .form-wrap.done form,#webinar-registration .form-wrap.done h3{display:none}
+        #webinar-registration .form-wrap.done .success{display:block}
+        #webinar-registration label.field{display:block;font-size:14px;color:#596062;margin:0 0 5px 0}
+        #webinar-registration input[type="text"],#webinar-registration input[type="email"]{display:block;width:100%;box-sizing:border-box;border:1px solid #F2F2F2;border-radius:4px;padding:8px 15px;font-size:14px;line-height:20px;font-family:Poppins,Montserrat,"Open Sans";margin:0 0 15px 0;outline:none;transition:border-color .3s}
+        #webinar-registration input:focus{border-color:#d8d8d8}
+        #webinar-registration input::placeholder{color:#C1C1C1}
+        #webinar-registration label.agree{display:block;font-size:14px;color:#596062;margin:5px 0 0 0}
+        #webinar-registration label.agree input{margin-right:10px}
+        #webinar-registration .buttons{text-align:center;padding:30px 0 0 0}
+        #webinar-registration button.btn{border:0;cursor:pointer;font-family:inherit}
+        #webinar-registration button.btn[disabled]{opacity:.6;cursor:default}
+        #webinar-registration .message{text-align:center;font-size:16px;margin:20px 0 0 0;color:#0E84BC}
+        #webinar-registration .message:empty{display:none}
+        #webinar-registration .req{color:#ff0000}
+    </style>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Poppins:wght@400;500;600&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400;1,600;1,700;1,800&display=swap" rel="stylesheet">
+
+    <link href="/css/app.css" rel="stylesheet" type="text/css" />
+    <link href="/css/swiper-bundle.min.css" rel="stylesheet" type="text/css" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/imgs/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/imgs/favicon/favicon_32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/imgs/favicon/favicon_16x16.png">
+    <link rel="icon" type="image/x-icon" href="/imgs/favicon/favicon.ico">     <meta property="og:image" content="https://lsfusion-erp.com/imgs/logo.png" />
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DLWGTTBWQ6"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-DLWGTTBWQ6');
+    </script>
+
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript" >
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+   ym(92371247, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true
+   });
+</script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/92371247" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    <!-- /Yandex.Metrika counter -->
+</head>
+<body>
+<nav>
+    <div class="inner">
+        <h2><a href="/#top" title="Go to home page">LSFusion ERP</a></h2>
+        <a class="menu-link" href="#menu">Навигация по сайту</a>
+        <ul class="nav">
+            <li><a href="/why.html">Преимущества</a></li>
+            <li><a href="/cases.html" target="_blank">Клиенты</a></li>
+            <li><a href="/modules.html">Модули</a></li>
+            <li><a href="/wms.html">WMS</a></li>
+            <li><a href="/faq.html">FAQ</a></li>
+            <li><a href="https://lsfusion.org/ru/" target="_blank">О платформе</a></li>
+            <li><a href="/about.html">О нас</a></li>             <li id="search">                 <a href="https://www.google.com/search?q=site%3Alsfusion-erp.com" target="_blank">Поиск</a>                 <form method="get" action="https://www.google.com/search" target="_blank">                     <input type="hidden" name="q" id="q" value="" />                     <input type="text" id="term" placeholder="Введите поисковый запрос" />                     <input type="submit" value="Поиск" />                 </form>             </li>
+            <li><a href="https://erp.lsfusion.org/login?user=guest&password=guest" target="_blank" class="special" title="Попробовать демо">Демо</a></li>
+            <!--li id="languages">
+                <div class="language">
+                    <strong>En</strong>
+                    <ul>
+                        <li><a href="ru/">Ру</a></li>
+                        <li><a href="uk/">Ук</a></li>
+                        <li><a href="by/">Бе</a></li>
+                        <li><span class="current">En</span></li>
+                    </ul>
+                </div>
+            </li-->
+        </ul>
+    </div>
+</nav>
+
+<main class="inner"><section id="section-single-news">
+    <div class="inner" id="webinar-registration">
+        <h1>Регистрация на вебинар</h1>
+        <div class="columns">
+            <!-- Описание вебинара: заполняется вручную под каждый вебинар -->
+            <div class="webinar-info">
+                <h2>Дашборды. Визуализация данных в lsFusion ERP</h2>
+                <p class="when">22 декабря 2026, 11:00 (МСК)</p>
+                <p>На вебинаре познакомимся с дашбордами — информационными панелями, на которых данные lsFusion ERP можно представлять в виде графиков, диаграмм и индикаторов.</p>
+                <h3>В программе</h3>
+                <ul>
+                    <li>Возможности модуля: какие задачи можно решать с помощью дашбордов.</li>
+                    <li>Способы визуализации показателей: графики, круговые диаграммы, гистограммы и индикаторы, настройка их оформления и обновления данных.</li>
+                    <li>Инструменты визуализации: выбор макета, добавление и размещение элементов.</li>
+                    <li>Настройка для пользователей: доступ к дашбордам и их автоматическое открытие при входе в систему.</li>
+                    <li>Ответы на вопросы.</li>
+                </ul>
+                <p>Для посещения вебинара нужно пройти регистрацию. Запись вебинара мы выложим в наших каналах YouTube и VK.</p>
+            </div>
+
+            <div class="form-wrap">
+            <h3>Заполните форму</h3>
+            <!-- Сюда Бизон подставляет дату и время ближайшего сеанса (используется в сообщении об успешной регистрации) -->
+            <span class="webinar_date" hidden></span><span class="webinar_time" hidden></span>
+            <form id="bizon-form" novalidate>
+                <label class="field" for="w-company">Компания <span class="req">*</span></label>
+                <input type="text" id="w-company" name="company" placeholder="Название компании" required />
+
+                <label class="field" for="w-name">Имя</label>
+                <input type="text" id="w-name" name="name" placeholder="Ваше имя" />
+
+                <label class="field" for="w-position">Должность</label>
+                <input type="text" id="w-position" name="position" placeholder="Ваша должность" />
+
+                <label class="field" for="w-email">E-mail <span class="req">*</span></label>
+                <input type="email" id="w-email" name="email" placeholder="name@company.com" required />
+
+                <!-- Bizon365 принимает только поле username: собираем его из имени, компании и должности -->
+                <input type="hidden" id="w-username" name="username" value="" />
+
+                <label class="agree" for="w-agree"><input type="checkbox" id="w-agree" required checked /> Я согласен на обработку персональных данных. <a href="/politics.html" target="_blank">Ознакомиться с политикой обработки персональных данных</a></label>
+
+                <div class="buttons">
+                    <button type="submit" class="btn">Зарегистрироваться</button>
+                </div>
+                <p class="message"></p>
+            </form>
+            <p class="success">Вы зарегистрированы на вебинар<span class="success-when"></span>.<br /><br />Ссылка на подключение к вебинару будет отправлена на указанный e-mail за день до начала вебинара.</p>
+            </div>
+        </div>
+    </div>
+</section></main>
+
+<footer>
+    <div class="inner">
+        <nav>
+            <div>
+                <h3><a href="/#top">LSFusion ERP</a></h3>
+                <p>Разработано на бесплатной открытой платформе<br /> <a href="https://lsfusion.org/" target="_blank" title="Откроется в новом окне">lsFusion</a></p>
+            </div>
+            <ul class="links">
+                <li><a href="/news.html">Новости</a></li>
+                <li><a href="/equipment.html">Оборудование</a></li>
+                <li><a href="/faq.html#technical_requirements">Технические требования</a></li>
+                <li><a href="https://docs.lsfusion-erp.com/" target="_blank" title="Откроется в новом окне">Документация</a></li>
+                <li><a href="/faq.html">FAQ</a></li>
+            </ul>
+            <ul class="social">
+                <li class="blog"><a href="https://habr.com/ru/company/lsfusion/blog/" target="_blank" title="Откроется в новом окне">Читайте наш блог на Habr</a></li>
+                <li class="sl"><a href="https://join.slack.com/t/lsfusion/shared_invite/zt-2klihpl2q-h6ol~nDRPky~O1uHC14Dwg" target="_blank" title="Откроется в новом окне">Добавляйтесь в наш Slack-чат</a></li>
+                <li class="yt"><a href="https://www.youtube.com/channel/UCvIrMhozcl2psh2HbsieR4g" target="_blank" title="Откроется в новом окне">Подписывайтесь на YouTube канал</a></li>
+                <li class="ln"><a href="https://www.linkedin.com/company/lsfusion" target="_blank" title="Откроется в новом окне">Следите за новостями в LinkedIn</a></li>
+                <li class="tel"><a href="https://t.me/lsfusion_official " target="_blank" title="Откроется в новом окне">Присоединяйтесь к @lsfusion_official</a></li>
+            </ul>
+            <ul class="community">
+                <li><h3>Беларусь</h3></li>
+                <li class="em"><a href="mailto:info@lsfusion.org" target="_blank" title="Написать нам">office@luxsoft.by</a></li>
+                <li class="phone"><a href="tel:375291112233" target="_blank" title="Откроется в новом окне">+375(29)642-11-87</a></li>
+                <li><br /><h3>Россия</h3></li>
+                <li class="em"><a href="mailto:info@lsfusion.org" target="_blank" title="Написать нам">info@fit.ru</a></li>
+                <li class="phone"><a href="tel:" target="_blank" title="Позвонить нам">+7(495)369-49-40</a></li>
+            </ul>
+        </nav>
+
+        <div id="absfooter">
+            <p id="copyright">&copy; <script>document.write((new Date()).getFullYear())</script> lsFusion Foundation</p>
+
+            <ul>
+                <li><a href="mailto:info@lsfusion.org" id="report">Сообщить об ошибке</a></li>
+            </ul>
+
+        </div>
+    </div>
+</footer>
+
+<span class="contactus" title="Click to Contact Us">Contact Us</span>
+
+<div id="contactuspopup" class="popup">
+    <span class="close">x</span>
+    <div class="inner">
+        <h3>Напишите нам</h3>
+        <form method="post" action="https://luxsoft.by/brended_sites/unstatic.php">
+
+            <input type="hidden" name="subject" value="ERP: напишите нам" />
+                         <input type="hidden" name="to[]" value="office#luxsoft.by" />
+            <input type="hidden" name="to[]" value="info#fit.ru" />
+            <input type="hidden" name="to[]" value="info#lsfusion-erp.com" />
+            <input type="hidden" name="to[]" value="komirenko.roman#fit.ru" />
+            <input type="hidden" name="thankyou" value="https://lsfusion-erp.com/thank-you.html" />
+            <fieldset>
+                <input type="text" name="first_name" value="" placeholder="Ваше имя*" required />
+                <input type="text" name="organisation" value="" placeholder="Организация" />
+                <input type="email" name="email" value="" placeholder="Email*" required />
+                <input type="text" name="phone" value="" placeholder="Телефон" />
+                <textarea name="comment" placeholder="Сообщение*" rows="10" cols="6" required></textarea><label for="newsletter"><input type="checkbox" name="newsletter" value="yes" id="newsletter" checked /> Я согласен получать новостную рассылку (информация о новых возможностях программы lsFusion ERP, оповещения о мероприятиях, промо предложения)</label>
+
+                <label for="agree"><input type="checkbox" name="agree" value="yes" id="agree" required /> Я согласен на обработку персональных данных. <a href="/politics.html" target="_blank">Ознакомиться с политикой обработки персональных данных</a></label>
+
+            </fieldset>
+            <div class="buttons">
+                <input type="submit" value="Отправить" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div id="reportpopup" class="popup">
+    <span class="close">x</span>
+    <div class="inner">
+        <h3>Сообщите об ошибке</h3>
+        <p>Помогите нам стать лучше! Если Вы заметили ошибку, сообщите нам об этом.</p>
+        <form method="post" action="https://luxsoft.by/brended_sites/unstatic.php">
+
+            <input type="hidden" name="subject" value="ERP: баг репорт" />
+                         <input type="hidden" name="to[]" value="office#luxsoft.by" />
+            <input type="hidden" name="to[]" value="info#fit.ru" />
+            <input type="hidden" name="to[]" value="info#lsfusion-erp.com" />
+            <input type="hidden" name="to[]" value="komirenko.roman#fit.ru" />
+            <input type="hidden" name="thankyou" value="https://lsfusion-erp.com/thank-you.html" />
+
+            <fieldset>
+                <input type="text" name="name" value="" placeholder="Ваше имя" />
+                <input type="email" name="email" value="" placeholder="Email" />
+                <input type="text" name="phone" value="" placeholder="Телефон" />
+                <textarea name="comment" placeholder="Ваш комментарий*" rows="10" cols="6" required></textarea>
+            </fieldset>
+            <div class="buttons">
+                <input type="submit" value="Отправить" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<script src="https://static.bizon365.ru/form/anyform.min.js"></script>
+<script>
+    (function () {
+        // Идентификатор страницы регистрации в Бизон365 (формат "XXXX:ID").
+        var BIZON_PAGE_ID = '211485:register';
+
+        var form = document.getElementById('bizon-form');
+        var message = form.querySelector('.message');
+
+        var wrap = document.querySelector('#webinar-registration .form-wrap');
+
+        // Бизон выводит в .message и ошибки, и сообщение об успехе. Успех помечен
+        // элементом .reg-success (см. successMessage ниже): тогда прячем форму
+        // и показываем текст с датой и временем, полученными от Бизона.
+        new MutationObserver(function () {
+            if (!message.querySelector('.reg-success')) return;
+            var when = [wrap.querySelector('.webinar_date').textContent.trim(),
+                        wrap.querySelector('.webinar_time').textContent.trim()].filter(Boolean).join(', ');
+            var target = wrap.querySelector('.success-when');
+            if (when) {
+                var strong = document.createElement('strong');
+                strong.textContent = when;
+                target.appendChild(document.createTextNode(' '));
+                target.appendChild(strong);
+            }
+            message.innerHTML = '';
+            wrap.classList.add('done');
+        }).observe(message, { childList: true });
+
+        function val(id) { return document.getElementById(id).value.trim(); }
+
+        function buildUsername() {
+            var name = val('w-name');
+            var extra = [val('w-company'), val('w-position')].filter(Boolean).join(', ');
+            document.getElementById('w-username').value =
+                name ? (extra ? name + ' (' + extra + ')' : name) : extra;
+        }
+
+        // Проверка обязательных полей. Регистрируется ДО инициализации Бизона,
+        // поэтому срабатывает раньше его обработчика и может остановить отправку.
+        form.addEventListener('submit', function (e) {
+            buildUsername();
+            var error = '';
+            if (!val('w-company')) error = 'Укажите название компании';
+            else if (!form.elements.email.checkValidity() || !val('w-email')) error = 'Укажите правильный e-mail';
+            else if (!document.getElementById('w-agree').checked) error = 'Подтвердите согласие на обработку персональных данных';
+            if (error) {
+                e.preventDefault();
+                e.stopImmediatePropagation();
+                message.textContent = error;
+            }
+        });
+
+        $bizon_init_form({
+            selectors: {
+                form: '#bizon-form',
+                message: '#bizon-form .message',
+                closestDate: '.webinar_date',
+                closestTime: '.webinar_time'
+            },
+            form_fields: {
+                email: '#w-email',
+                username: { el: '#w-username', required: false },
+                // Дополнительные поля передаются в Бизон как есть
+                company: '#w-company',
+                position: { el: '#w-position', required: false }
+            },
+            pageId: BIZON_PAGE_ID,
+            closestDateOnly: true,
+            redirectUrl: '',
+            successMessage: '<span class="reg-success"></span>',
+            allowFormAction: false
+        });
+    })();
+</script>
+
+<script
+        src="https://code.jquery.com/jquery-2.2.4.min.js"
+        integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44="
+        crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.js?features=IntersectionObserver"></script>
+<script src="/js/jquery.popupoverlay.js"></script>
+<script src="/js/jquery.validate.min.js"></script>
+<script src="/js/localization/messages_ru.js"></script>
+<script src="/js/app.js"></script>
+
+</body>
+</html>

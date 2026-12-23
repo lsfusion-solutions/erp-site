@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="337" height="337" viewBox="0 0 337 337">
+    <circle cx="168.5" cy="168.5" r="108" fill="#0062bd"/>
+    <text x="168.5" y="148" fill="white" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="66">ESB</text>
+    <g transform="translate(116 169)" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M5 25v41h66M1 66h70M0 17 7 0h71l7 17a8.5 8.5 0 0 1-17 0 8.5 8.5 0 0 1-17 0 8.5 8.5 0 0 1-17 0 8.5 8.5 0 0 1-17 0 8.5 8.5 0 0 1-17 0Z"/>
+      <path d="M17 17 21 0m13 17 1.5-17M51 17 49.5 0M68 17 64 0M0 17h85M16 66V35h17v31M42 35h20v18H42z"/>
+      <rect x="71" y="17" width="34" height="55" rx="5" fill="#0062bd"/>
+      <path d="M84 23h8M86 66h4"/>
+      <path d="m79 44 6 6 12-13" stroke="#26c4f7" stroke-width="4"/>
+    </g>
+</svg>
